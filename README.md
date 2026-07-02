@@ -78,11 +78,11 @@ différents, pour éviter de dupliquer des `switch` un peu partout.
 
 ## Pour lancer le projet
 
-​```bash
+```bash
 flutter create .   # régénère les dossiers de plateforme (non versionnés)
 flutter pub get
 flutter run -d chrome   # ou flutter run pour mobile/desktop
-​```
+```
 
 ## Ce que je ferais ensuite avec plus de temps
 
